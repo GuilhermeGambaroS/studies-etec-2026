@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condicional 1</title>
+    <script>
+
+            let val;
+            let cod;
+            let total;
+
+            val = prompt("Informe o valor do produto: ");
+            val = parseFloat(val);
+
+            cod = prompt("Informe o código de aumento do produto: ");
+            cod = parseInt(cod);
+
+            if (cod == 1){
+                total = val * 1.15;
+            }
+            else if (cod == 3)
+            {
+                total = val * 1.2
+            }
+            else if (cod == 4)
+            {
+                total = val * 1.35
+            }
+            else if (cod == 8)
+            {
+                total = val * 1.4
+            }
+            else 
+            {
+                alert("código inválido!");
+                total = 0;
+                val = 0;
+            }
+
+            alert("Valor anterior do produto: " + val.toFixed(2));
+            alert("Valor reajustado do Produto: " + total.toFixed(2));
+            alert("Diferença dos valores: " + (total - val));
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

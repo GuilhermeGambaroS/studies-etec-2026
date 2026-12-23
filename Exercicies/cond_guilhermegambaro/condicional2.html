@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condicional 2</title>
+    <script>
+        let cod;
+        let quant;
+        let lanche;
+        let val;
+        let valortotal;
+
+        cod = parseInt(prompt("Informe o código do lanche desejado: "));
+        quant = parseInt(prompt("Informe a quantidade desejada: "));
+
+        if (cod == 100) {
+            val = 18.00;
+            lanche = "Cachorro-quente";
+        }
+        else if (cod == 101)
+        {
+            val = 22.00;
+            lanche = "Hambúrguer";
+        }
+        else if (cod == 102)
+        {
+            val = 28.00;
+            lanche = "X-burguer";
+        }
+        else if (cod == 103)
+        {
+            val = 15.50;
+            lanche = "Bauru simples";
+        }
+        else if (cod == 104)
+        {
+            val = 18.90;
+            lanche = "Bauru duplo";
+        }
+        else
+        {
+            alert("Código inválido!");
+            lanche = -1;
+        }
+
+        // Só exibe o resumo se um lanche válido foi encontrado
+        if (lanche != -1) {
+            valortotal = val * quant;
+            alert(
+                "Lanche selecionado: " + lanche +
+                "\nValor por lanche: R$ " + val.toFixed(2) +
+                "\nQuantidade: " + quant +
+                "\nValor total da compra: R$ " + valortotal.toFixed(2)
+            );
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condicional 3</title>
+
+    <script>
+        let valor;
+        let valortotal;
+        let pagamento;
+
+        valor = parseFloat(prompt("Informe o valor do produto: "));
+        pagamento = parseInt(prompt("Deseja em qual forma de pagamento:\n1 - A vista.\n2 - A prazo."));
+
+        if (pagamento == 1)
+        {
+            pagamento = "A vista. (Desconto de 10%)";
+            valortotal = valor * 0.9;
+        }
+        else if(pagamento == 2)
+        {
+            pagamento = "A prazo. (Taxa de 10%)";
+            valortotal = valor * 1.1;
+        }
+        else
+        {
+            alert("Opção invalida.");
+            pagamento = -1;
+        }
+
+        if (pagamento != -1){
+            valortotal = valortotal.toFixed(2)
+            alert(
+                "Valor total: " + valortotal +
+                "\nForma de pagamento: " + pagamento +
+                "\nDiferença de valor: " + (valortotal - valor).toFixed(2)
+            );
+        }
+
+    </script>
+
+</head>
+<body>
+    
+</body>
+</html>

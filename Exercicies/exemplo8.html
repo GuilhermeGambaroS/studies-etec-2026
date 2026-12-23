@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 8</title>
+    <script>
+
+            let n1;
+            let n2;
+            let m;
+            let cond;
+
+            n1=prompt("Informe a primeira nota do aluno: ");
+            n1=parseFloat(n1);
+
+            n2=prompt("Informe a segunda nota do aluno: ");
+            n2=parseFloat(n2);
+
+            m = (n1 + n2) / 2;
+            m=m.toFixed(1); 
+
+            if (m >= 6) {
+                cond = "Aprovado";
+            } else {
+                cond = "Reprovado"
+            } 
+
+            document.write("Primeiro bimestre: "+n1);
+            document.write("<br>Segundo bimestre: "+n2);
+            document.write("<br>Média do Aluno: "+m);
+            document.write("<br>Situação do Aluno: "+cond);
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>
